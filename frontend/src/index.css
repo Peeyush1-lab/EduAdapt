@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-slate-50 text-slate-800 antialiased; font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+input, select, textarea { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100; }
+input[type="radio"], input[type="checkbox"] { @apply w-auto; }
+label { @apply mb-1 block text-sm font-medium text-slate-700; }
